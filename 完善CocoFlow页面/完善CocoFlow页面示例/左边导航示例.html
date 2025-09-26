@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CocoFlow 页面</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex: 1;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav li {
+    margin: 0 10px;
+    cursor: pointer;
+    color: #333;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #f5f5f5;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.sidebar-header .icon-star {
+    color: gold;
+}
+
+.sidebar-header .count {
+    color: #888;
+}
+
+.sidebar-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    margin: 0 0 10px;
+}
+
+.card p {
+    margin: 0;
+    color: #666;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.workflow-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.workflow-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: calc(33.333% - 20px);
+}
+
+.workflow-item h4 {
+    margin: 0 0 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">CocoFlow</div>
+            <nav class="nav">
+                <ul>
+                    <li>应用中心</li>
+                    <li>工作空间</li>
+                    <li>知识库</li>
+                    <li>数学空间</li>
+                    <li>学习空间</li>
+                    <li>AI应用精选</li>
+                </ul>
+            </nav>
+        </header>
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <span class="icon-star">★</span>
+                我的收藏
+                <span class="count">123</span>
+            </div>
+            <ul class="sidebar-list">
+                <li class="sidebar-item">测试用工作流</li>
+            </ul>
+        </aside>
+        <main class="main-content">
+            <div class="card">
+                <h3>新建应用</h3>
+                <p>创建空白应用</p>
+                <button>去新建</button>
+            </div>
+            <div class="card">
+                <h3>文件导入</h3>
+                <p>导入文件以创建</p>
+                <button>去导入</button>
+            </div>
+            <div class="card">
+                <h3>模板创建</h3>
+                <p>选择应用模板创建</p>
+                <button>选择模板</button>
+            </div>
+            <div class="workflow-list">
+                <div class="workflow-item">
+                    <h4>测试用工作流</h4>
+                    <p>2025-6-12 09:40:49</p>
+                    <button>未发布</button>
+                </div>
+                <div class="workflow-item">
+                    <h4>测试用工作流-聊天式</h4>
+                    <p>2025-6-11 10:46:42</p>
+                    <button>已发布</button>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

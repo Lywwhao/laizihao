@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./font/iconfont.css">
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+        }
+        .header{
+            background-color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .header h1{
+            font-size: 24px;
+            margin: 0;
+        }
+        .nav{
+            display: flex;
+            gap: 20px;
+        }
+        .lefts{
+            background-color: #fff;
+            margin: 5px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            width: 250px;
+            height: 850px;
+        }
+        .nav a{
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+            margin: 15px;
+        }
+        .lefts a{
+            color: black;
+            text-decoration: none;
+            font-size: 16px;
+            margin: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1 class="left">CocoFlow</h1>
+        <div class="nav">
+            <a href="#" class="iconfont icon-yingyongzhongxin ">应用中心</a>
+            <a href="#" class="iconfont icon-gongzuokongjian ">工作空间</a>
+            <a href="#" class="iconfont icon-zhishiku">知识库</a>
+            <a href="#" class="iconfont icon-jiaoxuekongjian">教学空间</a>
+            <a href="#" class="iconfont icon-xuexikongjian">学习空间</a>
+            <a href="#" class="iconfont icon-yingyongzhongxin">AI应用精选</a>
+        </div>
+    </div>
+    <div class="lefts">
+         <a href="#" class="iconfont icon-a-shoucang-yishoucang ">我的收藏</a>
+         <a href="#" class="iconfont icon-test">测试用工作流</a>
+         <a href="#" class="iconfont icon-morentouxiang">123</a>
+    </div>
+    <div>
+        <div>
+        <select>
+            <option>全部</option>
+        </select>
+        <select>
+            <option>状态</option>
+        </select>
+        <select>
+            <option>标签</option>
+        </select>
+        <input type="text">搜索
+        </div>
+    </div>
+</body>
+</html>
